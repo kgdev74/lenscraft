@@ -1,0 +1,690 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LensCraft Photography - Professional Photography Services</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+      <div class="loader"></div>
+      <p>Loading LensCraft Photography</p>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <i class="fas fa-camera"></i>
+          <span>LensCraft</span>
+        </div>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+          <li><a href="#pricing" class="nav-link">Pricing</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li>
+            <button class="theme-toggle" id="themeToggle">
+              <i class="fas fa-moon"></i>
+            </button>
+          </li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="hero-text animate-on-scroll">
+          <h1 class="hero-title">Capturing Your Beautiful Moments Forever</h1>
+          <p class="hero-subtitle">
+            Professional Photography Services for Every Occasion
+          </p>
+          <div class="hero-buttons">
+            <a href="#portfolio" class="btn btn-primary">View Portfolio</a>
+            <a href="#contact" class="btn btn-secondary">Book a Session</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-background">
+        <div class="hero-image"></div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+      <div class="container">
+        <h2 class="section-title animate-on-scroll">
+          About LensCraft Photography
+        </h2>
+        <p class="section-subtitle animate-on-scroll">
+          Crafting Visual Stories Since 2015
+        </p>
+
+        <div class="about-content">
+          <div class="about-text animate-on-scroll">
+            <p>
+              At LensCraft Photography, we believe every moment tells a unique
+              story. With over 8 years of experience in professional
+              photography, we specialize in capturing the essence of your most
+              precious memories with elegance and creativity.
+            </p>
+            <p>
+              Our team of talented photographers combines artistic vision with
+              technical expertise to deliver stunning images that exceed
+              expectations. We're passionate about our craft and dedicated to
+              providing exceptional service.
+            </p>
+            <div class="about-stats">
+              <div class="stat">
+                <h3>500+</h3>
+                <p>Happy Clients</p>
+              </div>
+              <div class="stat">
+                <h3>1000+</h3>
+                <p>Events Covered</p>
+              </div>
+              <div class="stat">
+                <h3>50+</h3>
+                <p>Awards Won</p>
+              </div>
+            </div>
+          </div>
+          <div class="photographer-cards">
+            <div class="photographer-card animate-on-scroll">
+              <div class="photographer-image">
+                <i class="fas fa-user-circle"></i>
+              </div>
+              <h3>Sarah Johnson</h3>
+              <p class="role">Lead Photographer</p>
+              <p>
+                Master of portrait and wedding photography with a keen eye for
+                detail.
+              </p>
+            </div>
+            <div class="photographer-card animate-on-scroll">
+              <div class="photographer-image">
+                <i class="fas fa-user-circle"></i>
+              </div>
+              <h3>Michael Chen</h3>
+              <p class="role">Event Photographer</p>
+              <p>
+                Specializes in capturing candid moments and dynamic event
+                photography.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+      <div class="container">
+        <h2 class="section-title animate-on-scroll">Our Services</h2>
+        <p class="section-subtitle animate-on-scroll">
+          Professional Photography for Every Occasion
+        </p>
+
+        <div class="services-grid">
+          <div class="service-card animate-on-scroll">
+            <div class="service-image">
+              <i class="fas fa-ring"></i>
+            </div>
+            <h3>Wedding Photography</h3>
+            <p>
+              Capture the magic of your wedding day with our professional
+              wedding photography services. From pre-wedding shots to the grand
+              celebration.
+            </p>
+            <button class="read-more-btn">Read More</button>
+          </div>
+
+          <div class="service-card animate-on-scroll">
+            <div class="service-image">
+              <i class="fas fa-calendar-days"></i>
+            </div>
+            <h3>Event Photography</h3>
+            <p>
+              Professional coverage for corporate events, conferences, parties,
+              and celebrations. We capture every important moment of your
+              special day.
+            </p>
+            <button class="read-more-btn">Read More</button>
+          </div>
+
+          <div class="service-card animate-on-scroll">
+            <div class="service-image">
+              <i class="fas fa-portrait"></i>
+            </div>
+            <h3>Portrait Photography</h3>
+            <p>
+              Beautiful portrait photography that captures your personality and
+              essence. Perfect for family photos, headshots, and personal
+              branding.
+            </p>
+            <button class="read-more-btn">Read More</button>
+          </div>
+
+          <div class="service-card animate-on-scroll">
+            <div class="service-image">
+              <i class="fas fa-cube"></i>
+            </div>
+            <h3>Product Photography</h3>
+            <p>
+              Showcase your products in the best light with professional product
+              photography. Perfect for e-commerce and marketing materials.
+            </p>
+            <button class="read-more-btn">Read More</button>
+          </div>
+
+          <div class="service-card animate-on-scroll">
+            <div class="service-image">
+              <i class="fas fa-heart"></i>
+            </div>
+            <h3>Pre-Wedding Shoots</h3>
+            <p>
+              Romantic pre-wedding shoots in stunning locations. Create
+              memorable photos to celebrate your love story before the big day.
+            </p>
+            <button class="read-more-btn">Read More</button>
+          </div>
+
+          <div class="service-card animate-on-scroll">
+            <div class="service-image">
+              <i class="fas fa-star"></i>
+            </div>
+            <h3>Fashion Photography</h3>
+            <p>
+              Professional fashion and model photography. Perfect for fashion
+              brands, portfolios, and advertising campaigns.
+            </p>
+            <button class="read-more-btn">Read More</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Gallery -->
+    <section class="portfolio" id="portfolio">
+      <div class="container">
+        <h2 class="section-title animate-on-scroll">Our Portfolio</h2>
+        <p class="section-subtitle animate-on-scroll">
+          A Showcase of Our Best Work
+        </p>
+
+        <div class="portfolio-filters animate-on-scroll">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="weddings">Weddings</button>
+          <button class="filter-btn" data-filter="nature">Nature</button>
+          <button class="filter-btn" data-filter="portraits">Portraits</button>
+          <button class="filter-btn" data-filter="events">Events</button>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item animate-on-scroll" data-category="weddings">
+            <img
+              src="https://images.unsplash.com/photo-1519741497674-611481863552?w=500&h=500&fit=crop"
+              alt="Wedding Photography"
+            />
+            <div class="gallery-overlay">
+              <h3>Beautiful Wedding Ceremony</h3>
+              <p>Wedding Photography</p>
+              <button class="lightbox-btn">
+                <i class="fas fa-search-plus"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="gallery-item animate-on-scroll" data-category="nature">
+            <img
+              src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=500&h=500&fit=crop"
+              alt="Nature Photography"
+            />
+            <div class="gallery-overlay">
+              <h3>Mountain Landscape</h3>
+              <p>Nature Photography</p>
+              <button class="lightbox-btn">
+                <i class="fas fa-search-plus"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="gallery-item animate-on-scroll" data-category="portraits">
+            <img
+              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=500&fit=crop"
+              alt="Portrait Photography"
+            />
+            <div class="gallery-overlay">
+              <h3>Professional Portrait</h3>
+              <p>Portrait Photography</p>
+              <button class="lightbox-btn">
+                <i class="fas fa-search-plus"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="gallery-item animate-on-scroll" data-category="events">
+            <img
+              src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=500&h=500&fit=crop"
+              alt="Event Photography"
+            />
+            <div class="gallery-overlay">
+              <h3>Corporate Event Highlights</h3>
+              <p>Event Photography</p>
+              <button class="lightbox-btn">
+                <i class="fas fa-search-plus"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="gallery-item animate-on-scroll" data-category="weddings">
+            <img
+              src="https://images.unsplash.com/photo-1531062423294-d3be3ce63b7e?w=500&h=500&fit=crop"
+              alt="Wedding Reception"
+            />
+            <div class="gallery-overlay">
+              <h3>Wedding Reception</h3>
+              <p>Wedding Photography</p>
+              <button class="lightbox-btn">
+                <i class="fas fa-search-plus"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="gallery-item animate-on-scroll" data-category="nature">
+            <img
+              src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=500&h=500&fit=crop"
+              alt="Forest Photography"
+            />
+            <div class="gallery-overlay">
+              <h3>Forest Serenity</h3>
+              <p>Nature Photography</p>
+              <button class="lightbox-btn">
+                <i class="fas fa-search-plus"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="gallery-item animate-on-scroll" data-category="portraits">
+            <img
+              src="https://images.unsplash.com/photo-1511895426328-dc8714191300?w=500&h=500&fit=crop"
+              alt="Family Portrait"
+            />
+            <div class="gallery-overlay">
+              <h3>Family Moments</h3>
+              <p>Portrait Photography</p>
+              <button class="lightbox-btn">
+                <i class="fas fa-search-plus"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="gallery-item animate-on-scroll" data-category="events">
+            <img
+              src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=500&h=500&fit=crop"
+              alt="Concert Photography"
+            />
+            <div class="gallery-overlay">
+              <h3>Live Concert Performance</h3>
+              <p>Event Photography</p>
+              <button class="lightbox-btn">
+                <i class="fas fa-search-plus"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+      <div class="lightbox-content">
+        <button class="lightbox-close"><i class="fas fa-times"></i></button>
+        <img id="lightboxImage" src="" alt="" />
+        <button class="lightbox-prev">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="lightbox-next">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+      <div class="container">
+        <h2 class="section-title animate-on-scroll">Pricing Packages</h2>
+        <p class="section-subtitle animate-on-scroll">
+          Transparent Pricing for Quality Photography
+        </p>
+
+        <div class="pricing-grid">
+          <div class="pricing-card animate-on-scroll">
+            <div class="pricing-header">
+              <h3>Basic Package</h3>
+              <p class="pricing-subtitle">Perfect for Small Events</p>
+            </div>
+            <div class="price">
+              <span class="currency">$</span>
+              <span class="amount">499</span>
+            </div>
+            <ul class="pricing-features">
+              <li><i class="fas fa-check"></i> 4 Hours Coverage</li>
+              <li><i class="fas fa-check"></i> 200+ Edited Photos</li>
+              <li><i class="fas fa-check"></i> Digital Album</li>
+              <li><i class="fas fa-check"></i> 1 Photographer</li>
+              <li><i class="fas fa-times"></i> Video Recording</li>
+              <li><i class="fas fa-times"></i> Drone Photography</li>
+            </ul>
+            <button class="btn btn-primary-outline">Book Now</button>
+          </div>
+
+          <div class="pricing-card featured animate-on-scroll">
+            <div class="featured-badge">Most Popular</div>
+            <div class="pricing-header">
+              <h3>Premium Package</h3>
+              <p class="pricing-subtitle">For Most Occasions</p>
+            </div>
+            <div class="price">
+              <span class="currency">$</span>
+              <span class="amount">999</span>
+            </div>
+            <ul class="pricing-features">
+              <li><i class="fas fa-check"></i> 8 Hours Coverage</li>
+              <li><i class="fas fa-check"></i> 400+ Edited Photos</li>
+              <li><i class="fas fa-check"></i> Digital Album + USB</li>
+              <li><i class="fas fa-check"></i> 2 Photographers</li>
+              <li><i class="fas fa-check"></i> Video Recording (4K)</li>
+              <li><i class="fas fa-times"></i> Drone Photography</li>
+            </ul>
+            <button class="btn btn-primary">Book Now</button>
+          </div>
+
+          <div class="pricing-card animate-on-scroll">
+            <div class="pricing-header">
+              <h3>Luxury Package</h3>
+              <p class="pricing-subtitle">Ultimate Experience</p>
+            </div>
+            <div class="price">
+              <span class="currency">$</span>
+              <span class="amount">1999</span>
+            </div>
+            <ul class="pricing-features">
+              <li><i class="fas fa-check"></i> Unlimited Hours</li>
+              <li><i class="fas fa-check"></i> 800+ Edited Photos</li>
+              <li><i class="fas fa-check"></i> Digital Album + Albums</li>
+              <li><i class="fas fa-check"></i> 3+ Photographers</li>
+              <li><i class="fas fa-check"></i> 4K Video Recording</li>
+              <li><i class="fas fa-check"></i> Drone Photography</li>
+            </ul>
+            <button class="btn btn-primary-outline">Book Now</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+      <div class="container">
+        <h2 class="section-title animate-on-scroll">What Our Clients Say</h2>
+        <p class="section-subtitle animate-on-scroll">
+          Real Stories from Happy Customers
+        </p>
+
+        <div class="testimonials-grid">
+          <div class="testimonial-card animate-on-scroll">
+            <div class="testimonial-image">
+              <i class="fas fa-user-circle"></i>
+            </div>
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">
+              "LensCraft Photography captured our wedding beautifully. The team
+              was professional, creative, and a joy to work with. Highly
+              recommended!"
+            </p>
+            <h4 class="testimonial-name">Emily & James Smith</h4>
+            <p class="testimonial-role">Wedding Couple</p>
+          </div>
+
+          <div class="testimonial-card animate-on-scroll">
+            <div class="testimonial-image">
+              <i class="fas fa-user-circle"></i>
+            </div>
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">
+              "The product photography for my e-commerce business transformed my
+              sales. Amazing quality and attention to detail. Worth every
+              penny!"
+            </p>
+            <h4 class="testimonial-name">Mark Davis</h4>
+            <p class="testimonial-role">E-commerce Owner</p>
+          </div>
+
+          <div class="testimonial-card animate-on-scroll">
+            <div class="testimonial-image">
+              <i class="fas fa-user-circle"></i>
+            </div>
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">
+              "Our corporate event photos are stunning! The team captured all
+              the important moments and delivered them quickly. Excellent
+              service!"
+            </p>
+            <h4 class="testimonial-name">Sarah Thompson</h4>
+            <p class="testimonial-role">Event Organizer</p>
+          </div>
+
+          <div class="testimonial-card animate-on-scroll">
+            <div class="testimonial-image">
+              <i class="fas fa-user-circle"></i>
+            </div>
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">
+              "Had my family portraits taken and the results are absolutely
+              beautiful. The photographers made everyone feel comfortable and
+              relaxed."
+            </p>
+            <h4 class="testimonial-name">Jennifer Martinez</h4>
+            <p class="testimonial-role">Family Client</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2 class="section-title animate-on-scroll">Get In Touch</h2>
+        <p class="section-subtitle animate-on-scroll">
+          Let's Create Beautiful Memories Together
+        </p>
+
+        <div class="contact-content">
+          <div class="contact-info animate-on-scroll">
+            <div class="info-card">
+              <i class="fas fa-map-marker-alt"></i>
+              <h3>Address</h3>
+              <p>123 Photography Street<br />Creative City, CC 12345</p>
+            </div>
+            <div class="info-card">
+              <i class="fas fa-phone"></i>
+              <h3>Phone</h3>
+              <p>+1 (555) 123-4567<br />+1 (555) 987-6543</p>
+            </div>
+            <div class="info-card">
+              <i class="fas fa-envelope"></i>
+              <h3>Email</h3>
+              <p>info@lenscraft.com<br />booking@lenscraft.com</p>
+            </div>
+            <div class="info-card">
+              <i class="fas fa-clock"></i>
+              <h3>Business Hours</h3>
+              <p>
+                Mon - Fri: 9:00 AM - 6:00 PM<br />Sat - Sun: 10:00 AM - 4:00 PM
+              </p>
+            </div>
+          </div>
+
+          <form class="contact-form animate-on-scroll" id="contactForm">
+            <div class="form-group">
+              <input type="text" id="name" placeholder="Your Name" required />
+              <span class="error-message" id="nameError"></span>
+            </div>
+
+            <div class="form-group">
+              <input
+                type="email"
+                id="email"
+                placeholder="Your Email"
+                required
+              />
+              <span class="error-message" id="emailError"></span>
+            </div>
+
+            <div class="form-group">
+              <input
+                type="tel"
+                id="phone"
+                placeholder="Your Phone Number"
+                required
+              />
+              <span class="error-message" id="phoneError"></span>
+            </div>
+
+            <div class="form-group">
+              <select id="service" required>
+                <option value="">Select a Service</option>
+                <option value="wedding">Wedding Photography</option>
+                <option value="event">Event Photography</option>
+                <option value="portrait">Portrait Photography</option>
+                <option value="product">Product Photography</option>
+                <option value="pre-wedding">Pre-Wedding Shoots</option>
+                <option value="fashion">Fashion Photography</option>
+              </select>
+              <span class="error-message" id="serviceError"></span>
+            </div>
+
+            <div class="form-group">
+              <textarea
+                id="message"
+                placeholder="Your Message"
+                rows="5"
+                required
+              ></textarea>
+              <span class="error-message" id="messageError"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <span class="form-message" id="formMessage"></span>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3><i class="fas fa-camera"></i> LensCraft Photography</h3>
+            <p>
+              Capturing beautiful moments and creating lasting memories through
+              professional photography.
+            </p>
+          </div>
+
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#portfolio">Portfolio</a></li>
+              <li><a href="#pricing">Pricing</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h4>Services</h4>
+            <ul>
+              <li><a href="#services">Wedding Photography</a></li>
+              <li><a href="#services">Event Photography</a></li>
+              <li><a href="#services">Portrait Photography</a></li>
+              <li><a href="#services">Product Photography</a></li>
+              <li><a href="#services">Fashion Photography</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h4>Follow Us</h4>
+            <div class="social-icons">
+              <a href="#" target="_blank"><i class="fab fa-facebook"></i></a>
+              <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+              <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+              <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+              <a href="#" target="_blank"><i class="fab fa-pinterest"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2024 LensCraft Photography. All rights reserved.</p>
+          <div class="footer-links">
+            <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a> |
+            <a href="#">Sitemap</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
